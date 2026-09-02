@@ -16,7 +16,7 @@
 
 - **📧 Email:** louiziyassine003@gmail.com  
 - **🔗 LinkedIn:** [linkedin.com/in/yassine-louizi-b57507363](https://www.linkedin.com/in/yassine-louizi-b57507363/)  
-- **🌐 Portfolio:** [yassine-louizi.vercel.app](https://yassine-louizi.vercel.app/)
+- **🌐 Portfolio:** [yassinelouizi.com](https://yassinelouizi.com/)
 
 ---
 
