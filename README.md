@@ -8,11 +8,11 @@ TryHackMe Top 1% (270+ rooms) · Security internships at inwi and OCP Group
 
 ## Security projects
 
-**WAF Lab** (joint project): Docker lab comparing ModSecurity (CRS) with a custom rule-based Python WAF against SQL injection and XSS on DVWA
+**[WAF Lab](https://github.com/Yassinelouizi123/waf-lab)** (joint project): Docker lab comparing ModSecurity (CRS) with a custom rule-based Python WAF against SQL injection and XSS on DVWA
 
-**Recon-Dorker & Archive Parser:** Python tool automating passive reconnaissance with Google dorks and Wayback archive parsing
+**[Recon-Dorker & Archive Parser](https://github.com/Yassinelouizi123/recon-dorker):** Python tool automating passive reconnaissance with Google dorks and Wayback archive parsing
 
-**[Malware Detection](https://github.com/Yassinelouizi123/malware-detection-MODEL):** Random Forest classifier on static PE/ELF features (documentation)
+**[Malware Detection](https://github.com/Yassinelouizi123/malware-detection-MODEL):** Random Forest classifier on static PE/ELF features
 
 **AegisCTF:** self-hosted CTF platform on Proxmox with five vulnerable machines and an AI assistant (RAG)
 
