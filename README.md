@@ -1,50 +1,27 @@
-<h1 align="center">Hi 👋, I'm Louizi Yassine</h1>
-<h3 align="center">Cybersecurity & Cloud Engineering Student @ ENSAM Casablanca | Passionate about Ethical Hacking & Secure Systems</h3>
+# Hi, I'm Yassine Louizi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yassinelouizi123&label=Profile%20views&color=0e75b6&style=flat" alt="yassinelouizi123" /> </p>
+Final-year Cybersecurity & Cloud Computing engineering student at ENSAM Casablanca, focused on offensive security.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yassinelouizi123" alt="yassinelouizi123" /></a> </p>
+**Looking for a 4–6 month pentest / offensive security internship (PFE) from February 2027.**
 
----
+TryHackMe Top 1% (270+ rooms) · Security internships at inwi and OCP Group
 
+## Projects
 
+**[LOCKDOWN](https://github.com/Yassinelouizi123/lockdown)**: security awareness mini-games on passwords and digital identity
 
+**[Network Visualizer](https://github.com/Yassinelouizi123/network-visualizer)**: network graph with Dijkstra routing and node compromise simulation
 
----
+**[Finite Automata Manager](https://github.com/Yassinelouizi123/gestion-automates)**: automata tool with authentication and role-based access
 
-### 📫 How to reach me
+## Tools
 
-- **📧 Email:** louiziyassine003@gmail.com  
-- **🔗 LinkedIn:** [linkedin.com/in/yassine-louizi-b57507363](https://www.linkedin.com/in/yassine-louizi-b57507363/)  
-- **🌐 Portfolio:** [yassinelouizi.com](https://yassinelouizi.com/)
+**Web pentesting:** Burp Suite, OWASP ZAP, SQLmap, ffuf, Gobuster, Nuclei
 
----
+**Languages:** Python, C, Bash, SQL, Java, JavaScript, TypeScript
 
+**Systems and cloud:** Linux, Docker, AWS, Proxmox, Terraform, Ansible
 
+## Contact
 
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" /></a>
-  <a href="#"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" /></a>
-  <a href="#"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="40" /></a>
-  <a href="#"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="40" /></a>
-  <a href="#"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" /></a>
-  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" width="40" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" width="40" /></a>
-</p>
-
----
-
+[Portfolio](https://yassinelouizi.com/) · [LinkedIn](https://www.linkedin.com/in/yassine-louizi/) · [louiziyassine003@gmail.com](mailto:louiziyassine003@gmail.com)
